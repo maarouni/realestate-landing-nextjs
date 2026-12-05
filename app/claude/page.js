@@ -3,11 +3,9 @@ import Link from "next/link";
 export const metadata = {
   title: "RealEstate-Analytics.ai for Claude | Prospect, Grade & Analyze Deals",
   description:
-    "Prospect, grade, and analyze off- or on-market deals inside Claude with deterministic math: Deal Radar seller grades, comps, cap rate, DSCR, IRR, and stress tests.",
+    "Prospect, grade, and analyze off- or on-market deals inside Claude with calculations you can audit: Deal Radar seller grades, comps, cap rate, DSCR, IRR, and stress tests.",
   alternates: { canonical: "https://www.realestate-analytics.ai/claude" },
 };
-
-const CONNECTOR_URL = "https://mcp.realestate-analytics.ai/mcp";
 
 const card = { background: "#0c1a2e", border: "1px solid #1e3a5f", borderRadius: "16px", padding: "28px 24px", marginBottom: "20px" };
 const h2 = { fontSize: "18px", fontWeight: 700, color: "#f1f5f9", margin: "0 0 12px" };
@@ -75,23 +73,16 @@ export default function ClaudePage() {
         <section style={card}>
           <h2 style={h2}>Connect in one minute</h2>
           <ol style={{ ...body, paddingLeft: "20px", margin: 0 }}>
-            <li style={{ margin: "8px 0" }}>In Claude, open <strong>Settings → Customize → Connectors</strong>.</li>
             <li style={{ margin: "8px 0" }}>
-              Click <strong>Add → Add custom connector</strong>, name it <strong>RealEstate-Analytics</strong>, and paste:
-              <code style={{ display: "block", background: "#060f1e", border: "1px solid #1e3a5f", borderRadius: "8px", padding: "10px 12px", margin: "10px 0", color: "#f1f5f9", fontSize: "13px", overflowX: "auto", whiteSpace: "nowrap" }}>
-                {CONNECTOR_URL}
-              </code>
+              In Claude, open the connectors directory and search for <strong>RealEstate-Analytics.ai</strong>.
             </li>
-            <li style={{ margin: "8px 0" }}>Click <strong>Continue → Add → Connect</strong>, then sign in with Google.</li>
+            <li style={{ margin: "8px 0" }}>Click <strong>Connect</strong>.</li>
+            <li style={{ margin: "8px 0" }}>Sign in with Google.</li>
             <li style={{ margin: "8px 0" }}>
-              In a chat, turn it on from the <strong>+</strong> menu and ask, for example:{" "}
+              Start a new chat and ask, for example:{" "}
               <em>&ldquo;Analyze a $1.45M fourplex: $8,460/mo rent, $2,855/mo expenses, 20% down at 6.5%.&rdquo;</em>
             </li>
           </ol>
-          <p style={{ color: "#94a3b8", fontSize: "13px", margin: "14px 0 0" }}>
-            Custom connectors require a paid Claude plan. Once we&rsquo;re listed in Claude&rsquo;s Connectors Directory,
-            you&rsquo;ll also be able to add us from there.
-          </p>
         </section>
 
         <section style={{ ...card, borderColor: "#e0ac4c" }}>
@@ -122,7 +113,7 @@ export default function ClaudePage() {
           <a href="mailto:contact@realestate-analytics.ai" style={{ color: "#60a5fa", fontWeight: 600, textDecoration: "none" }}>
             contact@realestate-analytics.ai
           </a>{" "}
-          · Results are deterministic calculations from the inputs you provide, not investment advice.
+          · Results are calculations from the inputs you provide, not investment advice.
         </p>
       </div>
     </main>

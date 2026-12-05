@@ -3,11 +3,11 @@ import Link from "next/link";
 export const metadata = {
   title: "RealEstate-Analytics.ai for ChatGPT | Prospect, Grade & Analyze Deals",
   description:
-    "Prospect, grade, and analyze off- or on-market deals inside ChatGPT with deterministic math: Deal Radar seller grades, comps, cap rate, DSCR, IRR, and stress tests.",
+    "Prospect, grade, and analyze off- or on-market deals inside ChatGPT with calculations you can audit: Deal Radar seller grades, comps, cap rate, DSCR, IRR, and stress tests.",
   alternates: { canonical: "https://www.realestate-analytics.ai/chatgpt" },
 };
 
-const CONNECTOR_URL = "https://mcp.realestate-analytics.ai/mcp";
+const PLUGIN_URL = "https://chatgpt.com/plugins/plugin_asdk_app_6ad7d5ad7e5c81919dc283d6e9d7e830";
 
 const card = { background: "#0c1a2e", border: "1px solid #1e3a5f", borderRadius: "16px", padding: "28px 24px", marginBottom: "20px" };
 const h2 = { fontSize: "18px", fontWeight: 700, color: "#f1f5f9", margin: "0 0 12px" };
@@ -76,27 +76,17 @@ export default function ChatGPTPage() {
           <h2 style={h2}>Connect in one minute</h2>
           <ol style={{ ...body, paddingLeft: "20px", margin: 0 }}>
             <li style={{ margin: "8px 0" }}>
-              In ChatGPT, open <strong>Settings → Apps &amp; Connectors → Advanced settings</strong> and turn on{" "}
-              <strong>Developer mode</strong>.
+              Open the{" "}
+              <a href={PLUGIN_URL} style={{ color: "#60a5fa", fontWeight: 600, textDecoration: "none" }}>RealEstate-Analytics.ai plugin page</a>{" "}
+              in ChatGPT.
             </li>
+            <li style={{ margin: "8px 0" }}>Click <strong>Install plugin</strong>.</li>
+            <li style={{ margin: "8px 0" }}>Sign in with Google.</li>
             <li style={{ margin: "8px 0" }}>
-              Back in <strong>Apps &amp; Connectors</strong>, click <strong>Create</strong>, name it{" "}
-              <strong>RealEstate-Analytics</strong>, choose <strong>OAuth</strong> authentication, and paste:
-              <code style={{ display: "block", background: "#060f1e", border: "1px solid #1e3a5f", borderRadius: "8px", padding: "10px 12px", margin: "10px 0", color: "#f1f5f9", fontSize: "13px", overflowX: "auto", whiteSpace: "nowrap" }}>
-                {CONNECTOR_URL}
-              </code>
-            </li>
-            <li style={{ margin: "8px 0" }}>Click <strong>Create</strong>, then sign in with Google.</li>
-            <li style={{ margin: "8px 0" }}>
-              Start a new chat, select RealEstate-Analytics from the <strong>+</strong> menu, and ask, for example:{" "}
+              Start a new chat and ask, for example:{" "}
               <em>&ldquo;Analyze a $1.45M fourplex: $8,460/mo rent, $2,855/mo expenses, 20% down at 6.5%.&rdquo;</em>
             </li>
           </ol>
-          <p style={{ color: "#94a3b8", fontSize: "13px", margin: "14px 0 0" }}>
-            Custom connectors require a paid ChatGPT plan (Plus, Pro, Business, Enterprise, or Edu); on Business and
-            Enterprise, your admin may need to allow them. Once we&rsquo;re listed in ChatGPT&rsquo;s app directory,
-            you&rsquo;ll be able to add us there in one click.
-          </p>
         </section>
 
         <section style={{ ...card, borderColor: "#e0ac4c" }}>
@@ -127,7 +117,7 @@ export default function ChatGPTPage() {
           <a href="mailto:contact@realestate-analytics.ai" style={{ color: "#60a5fa", fontWeight: 600, textDecoration: "none" }}>
             contact@realestate-analytics.ai
           </a>{" "}
-          · Results are deterministic calculations from the inputs you provide, not investment advice.
+          · Results are calculations from the inputs you provide, not investment advice.
         </p>
       </div>
     </main>
