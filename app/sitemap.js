@@ -10,7 +10,6 @@ export default function sitemap() {
     { url: base, lastModified: now, changeFrequency: "weekly", priority: 1.0 },
     { url: `${base}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/workshop`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/pricing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/copilot`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/chatgpt`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
