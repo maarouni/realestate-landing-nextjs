@@ -35,6 +35,11 @@ export default function ClaudePage() {
   return (
     <main style={{ background: "#060f1e", minHeight: "100vh", padding: "80px 24px 120px" }}>
       <div style={{ maxWidth: "780px", margin: "0 auto" }}>
+        <nav style={{ fontSize: "13px", color: "#64748b", marginBottom: "18px" }}>
+          <Link href="/integrations" style={{ color: "#64748b", textDecoration: "none" }}>Integrations</Link>
+          <span style={{ margin: "0 8px" }}>/</span>
+          <span style={{ color: "#cbd5e1" }}>Claude</span>
+        </nav>
         <p style={{ fontSize: "13px", fontWeight: 700, letterSpacing: "0.2em", color: "#60a5fa", textTransform: "uppercase", marginBottom: "10px" }}>
           For Claude
         </p>

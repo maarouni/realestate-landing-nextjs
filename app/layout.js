@@ -278,6 +278,8 @@ export default function RootLayout({ children }) {
                 ))}
               </div>
             </div>
+            <NavLink href="/integrations" style={{color:"#ffffff",fontSize:"13px",fontWeight:"600",textDecoration:"none",padding:"0 14px",height:"32px",whiteSpace:"nowrap",display:"flex",alignItems:"center",borderRadius:"6px",marginRight:"8px"}}>Integrations</NavLink>
+
             <NavLink href="/about" style={{color:"#ffffff",fontSize:"13px",fontWeight:"600",textDecoration:"none",padding:"0 14px",height:"32px",whiteSpace:"nowrap",display:"flex",alignItems:"center",borderRadius:"6px",marginRight:"8px"}}>About</NavLink>
 
             <NavLink href="/contact" style={{color:"#ffffff",fontSize:"13px",fontWeight:"600",textDecoration:"none",padding:"0 14px",height:"32px",whiteSpace:"nowrap",display:"flex",alignItems:"center",borderRadius:"6px",marginRight:"8px"}}>Contact</NavLink>
@@ -299,6 +301,7 @@ export default function RootLayout({ children }) {
             <div className="nav-mobile-panel">
               <NavLink href="/tools">Tools</NavLink>
               <NavLink href="/blog">Blog</NavLink>
+              <NavLink href="/integrations">Integrations</NavLink>
               <NavLink href="/about">About</NavLink>
               <NavLink href="/contact">Contact</NavLink>
               <NavLink href="/pricing">Pricing</NavLink>
